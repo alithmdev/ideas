@@ -1,0 +1,21 @@
+body:
+  - type: markdown
+    attributes:
+      value: Look through the ideas first. If yours is there, vote for it. Everybody can read this, so leave out anything private.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What annoys you?
+      placeholder: Every time I want to ..., I have to ...
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What do you do about it today?
+      description: An app, a website, a workaround, or nothing.
+  - type: input
+    id: often
+    attributes:
+      label: How often does it happen?
+      placeholder: Every day, once a month, once a year
